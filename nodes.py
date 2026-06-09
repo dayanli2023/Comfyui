@@ -2458,6 +2458,7 @@ async def init_builtin_extra_nodes():
         "nodes_mediapipe.py",
         "nodes_gaussian_splat.py",
         "nodes_triposplat.py"
+        "nodes_looping.py",
     ]
 
     import_failed = []
